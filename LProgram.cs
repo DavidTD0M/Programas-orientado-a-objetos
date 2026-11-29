@@ -34,3 +34,20 @@ public class Libros
 
     
 }
+//Persona#2
+class Program
+{
+    static void Main()
+    {
+        // Solicitar la cantidad de libros
+        Console.Write("¿Cuantos libros desea registrar?: ");
+        int cantidadLibros = int.Parse(Console.ReadLine());
+
+        // Crear el arreglo de objetos tipo Libros
+        Libros[] biblioteca = new Libros[cantidadLibros];
+
+        Console.WriteLine("\nSe ha creado el arreglo para registrar " + cantidadLibros + " libros.");
+
+        // Los datos de cada libro serán registrados por la Persona 3
+    }
+}
