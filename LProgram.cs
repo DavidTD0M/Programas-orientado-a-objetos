@@ -1,10 +1,4 @@
-﻿using System;
-
-class Program
-{
-   
-    
-}
+using System;
 
 public class Libros
 {
@@ -16,7 +10,7 @@ public class Libros
     public string Editorial { get; set; }
     public int NumeroPaginas { get; set; }
 
-   
+
     public Libros()
     {
     }
@@ -32,10 +26,10 @@ public class Libros
         NumeroPaginas = numeroPaginas;
     }
 
-    
+
 }
 //Persona#2
-class Program
+public class Program
 {
     static void Main()
     {
@@ -48,6 +42,30 @@ class Program
 
         Console.WriteLine("\nSe ha creado el arreglo para registrar " + cantidadLibros + " libros.");
 
-        // Los datos de cada libro serán registrados por la Persona 3
+        for (int i = 0; i < cantidadLibros; i++)
+        {
+            Console.WriteLine("\nIngrese los datos del libro {0}:", i + 1);
+            Console.WriteLine("--------------------------------------------------");
+            Console.Write("Código: ");
+            int codigo = int.Parse(Console.ReadLine());
+            Console.Write("Título: ");
+            string titulo = Console.ReadLine();
+            Console.Write("Autor: ");
+            string autor = Console.ReadLine();
+            Console.Write("Año: ");
+            int anio = int.Parse(Console.ReadLine());
+            Console.Write("Editorial: ");
+            string editorial = Console.ReadLine();
+            Console.Write("Número de páginas: ");
+            int numeroPaginas = int.Parse(Console.ReadLine());
+
+            // Crear el objeto Libro y asignarlo al arreglo
+            biblioteca[i] = new Libros(codigo, titulo, autor, anio, editorial, numeroPaginas);
+        }
+        Console.WriteLine($"Libros registrados:");
+        for (int i = 0; i < cantidadLibros; i++)
+        {
+            Console.WriteLine($"Libro {i + 1}: {biblioteca[i].Titulo} - {biblioteca[i].Autor} ({biblioteca[i].Anio}) - {biblioteca[i].Editorial} - {biblioteca[i].NumeroPaginas} páginas");
+        }
     }
 }
