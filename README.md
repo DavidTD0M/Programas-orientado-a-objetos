@@ -1,6 +1,6 @@
 # Registro de libros 
 
-Repositorio correspondiente a la actividad de Algoritmos Computacionales, donde se implementan conceptos de programación orientada a objetos, clases, constructores y arreglos de objetos utilizando el lenguaje C#.
+Repositorio correspondiente a la actividad de Algoritmos Computacionale.
 
 # Participantes
 
