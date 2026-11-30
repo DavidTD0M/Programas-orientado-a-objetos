@@ -1,4 +1,4 @@
-# Registro de libros utilizando clases, objetos y arreglos
+# Registro de libros 
 
 Repositorio correspondiente a la actividad de Algoritmos Computacionales, donde se implementan conceptos de programación orientada a objetos, clases, constructores y arreglos de objetos utilizando el lenguaje C#.
 
