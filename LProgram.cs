@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 
 public class Libros
 {
@@ -66,6 +67,28 @@ public class Program
         for (int i = 0; i < cantidadLibros; i++)
         {
             Console.WriteLine($"Libro {i + 1}: {biblioteca[i].Titulo} - {biblioteca[i].Autor} ({biblioteca[i].Anio}) - {biblioteca[i].Editorial} - {biblioteca[i].NumeroPaginas} páginas");
+        }
+
+        //Persona#4 - Archivo de texto
+        string carpeta = AppDomain.CurrentDomain.BaseDirectory;
+        string ruta = Path.Combine(carpeta, "libros.txt");
+
+        using (StreamWriter sw = new StreamWriter(ruta))
+        {
+            for (int i = 0; i < cantidadLibros; i++)
+            {
+                sw.WriteLine($"{biblioteca[i].Codigo};{biblioteca[i].Titulo};{biblioteca[i].Autor};{biblioteca[i].Anio};{biblioteca[i].Editorial};{biblioteca[i].NumeroPaginas}");
+            }
+        }
+
+        if (File.Exists(ruta))
+        {
+            Console.WriteLine("\nArchivo creado correctamente en:");
+            Console.WriteLine(ruta);
+        }
+        else
+        {
+            Console.WriteLine("\nError: no se pudo crear el archivo.");
         }
     }
 }
