@@ -84,4 +84,13 @@ Los datos se presentan organizados en pantalla, permitiendo visualizar la inform
 
 # Capturas de Pantalla
 
+<img width="680" height="783" alt="image" src="https://github.com/user-attachments/assets/2667bbbc-d62b-4017-8acd-376bc0b97beb" />
 
+
+<img width="984" height="115" alt="image" src="https://github.com/user-attachments/assets/a4f4e6d6-0d1f-4e36-81c2-d437c4d313fb" />
+
+
+<img width="1166" height="195" alt="image" src="https://github.com/user-attachments/assets/96822df7-6351-45d2-826e-92429e04ce76" />
+
+
+<img width="842" height="436" alt="image" src="https://github.com/user-attachments/assets/93668e6e-6f5b-4919-9109-71010eb0805c" />
